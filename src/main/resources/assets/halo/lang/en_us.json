@@ -1,0 +1,13 @@
+{
+  "itemGroup.halo": "Example Mod Tab",
+  "block.halo.example_block": "Example Block",
+  "item.halo.example_item": "Example Item",
+
+  "halo.configuration.title": "halo Configs",
+  "halo.configuration.section.halo.common.toml": "halo Configs",
+  "halo.configuration.section.halo.common.toml.title": "halo Configs",
+  "halo.configuration.items": "Item List",
+  "halo.configuration.logDirtBlock": "Log Dirt Block",
+  "halo.configuration.magicNumberIntroduction": "Magic Number Text",
+  "halo.configuration.magicNumber": "Magic Number"
+}
